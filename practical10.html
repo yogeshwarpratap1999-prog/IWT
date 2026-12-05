@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Accessible Student Page</title>
+</head>
+<body>
+    <header>
+        <h1>Student Support Page</h1>
+    </header>
+
+    <nav>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+        <section id="services">
+            <h2>Student Services</h2>
+
+            <img src="college.jpg"
+                 alt="College campus"
+                 width="300" height="200">
+
+            <p>We provide academic support to students.</p>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Us</h2>
+
+            <form>
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" required>
+                <br><br>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                <br><br>
+
+                <label for="message">Your Message:</label>
+                <textarea id="message" name="message" required></textarea>
+                <br><br>
+
+                <input type="submit" value="Submit">
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Student Support Office</p>
+    </footer>
+</body>
+</html>

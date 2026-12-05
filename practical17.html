@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>CSS Animation</title>
+<style>
+body { font-family: Arial; text-align: center; background: #f2f2f2; }
+h1 { color: darkblue; }
+.card {
+    width: 250px; margin: 50px auto; padding: 20px; background: white;
+    border-radius: 10px; box-shadow: 0 0 10px gray; transition: transform 0.5s;
+}
+.card:hover { transform: scale(1.1); }
+button {
+    padding: 12px 25px; background: blue; color: white;
+    border: none; border-radius: 5px; transition: background 0.5s, transform 0.5s;
+}
+button:hover { background: green; transform: rotate(5deg); }
+.box {
+    width: 80px; height: 80px; background: orange; margin: 30px auto;
+    animation: move 3s infinite alternate;
+}
+@keyframes move {
+    from { transform: translateX(-80px); }
+    to { transform: translateX(80px); }
+}
+</style>
+</head>
+<body>
+<h1>CSS Transforms and Animations</h1>
+<div class="card"><h2>Product Card</h2><p>Hover over this card.</p><button>Click Me</button></div>
+<div class="box"></div>
+</body>
+</html>

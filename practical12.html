@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Student Profile</title>
+
+    <style>
+        /* Element Selector */
+        p {
+            color: blue;
+            font-size: 18px;
+        }
+
+        /* Class Selector */
+        .info {
+            color: green;
+        }
+
+        /* ID Selector */
+        #name {
+            color: red;
+        }
+
+        /* Attribute Selector */
+        input[type="text"] {
+            background-color: lightyellow;
+        }
+
+        /* Combined Selector */
+        div p {
+            font-style: italic;
+        }
+
+        /* Specificity Example */
+        p {
+            color: blue;
+        }
+
+        .info {
+            color: green;
+        }
+
+        #name {
+            color: red;
+        }
+
+        /* Inheritance */
+        div {
+            font-family: Arial;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Student Profile</h1>
+
+    <div>
+        <p id="name" class="info">Name: Yogeshwar Pratap Singh</p>
+        <p class="info">Course: B.Tech</p>
+        <p>College: Chitkara University</p>
+    </div>
+
+    <h2>Enter Your Details</h2>
+
+    <form>
+        Name:
+        <input type="text" name="name">
+        <br><br>
+
+        <input type="submit" value="Submit">
+    </form>
+</body>
+</html>

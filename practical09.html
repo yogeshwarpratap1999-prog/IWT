@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Student Portal</title>
+</head>
+<body>
+    <h1>College Student Portal</h1>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#notices">Notices</a>
+        <a href="#feedback">Feedback</a>
+    </nav>
+
+    <section id="home">
+        <h2>Welcome Student</h2>
+        <p>Welcome to the college student portal.</p>
+        <button onclick="alert('Welcome to Student Portal!')">
+            Click Here
+        </button>
+    </section>
+
+    <section id="notices">
+        <h2>College Notices</h2>
+        <ul>
+            <li>Check your timetable.</li>
+            <li>Submit your assignments on time.</li>
+            <li>Check examination dates.</li>
+        </ul>
+    </section>
+
+    <section id="feedback">
+        <h2>Feedback Form</h2>
+
+        <form onsubmit="alert('Thank you for your feedback!'); return false;">
+            Name:
+            <input type="text" name="name" required>
+            <br><br>
+
+            Feedback:
+            <textarea name="feedback" required></textarea>
+            <br><br>
+
+            <input type="submit" value="Submit Feedback">
+        </form>
+    </section>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Pseudo Classes and Elements</title>
+<style>
+body { font-family: Arial; text-align: center; background: #f2f2f2; }
+h1 { color: darkblue; }
+h1::before { content: "★ "; color: orange; }
+h1::after { content: " ★"; color: orange; }
+button {
+    background: blue; color: white; padding: 12px 25px;
+    border: none; border-radius: 5px; cursor: pointer;
+}
+button:hover { background: green; }
+a { color: blue; text-decoration: none; }
+a:hover { color: red; text-decoration: underline; }
+.box { background: lightblue; padding: 20px; margin: 20px; }
+.box::before { content: "Hello! "; color: red; font-weight: bold; }
+.box::after { content: " Welcome!"; color: green; font-weight: bold; }
+</style>
+</head>
+<body>
+<h1>Pseudo Classes and Elements</h1>
+<div class="box">This is a demonstration of pseudo-elements.</div>
+<p>First paragraph</p>
+<button>Hover Me</button>
+<p><a href="#">Click Here</a></p>
+</body>
+</html>
